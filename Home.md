@@ -1,1 +1,1 @@
-[Installing-vim8](test)
+[Installing vim8](Installing-vim8)
